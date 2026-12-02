@@ -1,2 +1,1 @@
-# amronstar-game
-Educational HTML Games
+index.html
